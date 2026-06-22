@@ -18,7 +18,7 @@ while True:
 		
 		with open("log.txt", "a", encoding = "utf-8") as file:
 			file.write(log_line)
-		print(f"Da ghi: {log_line.strip()}")
+		print(f"{log_line.strip()}")
 		
 	except RuntimeError as error:
 		time.sleep(2.0)
@@ -26,4 +26,4 @@ while True:
 	except Exception as error:
 		dhtDevice.exit()
 		raise error
-	time.sleep(5.0)
+	time.sleep(2.0)
